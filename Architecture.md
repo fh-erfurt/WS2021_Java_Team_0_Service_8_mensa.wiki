@@ -1,8 +1,7 @@
-[TOC]
 The service mensa holds and provides the data for searching and finding meals and allows the rating of meals. In this section are the
 - Internal data structure
 - General architecture
- described.
+described.
 # Internal data structure
 ## Overview
 The data structure is shown without the depending data that are provided by the Services Campus and Persons. The _unit_ is the main component and allows an is related to a location. The locations means a physical location e.g. an address or a GPS coordinate.
