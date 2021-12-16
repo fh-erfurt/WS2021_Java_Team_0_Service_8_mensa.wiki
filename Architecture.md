@@ -13,14 +13,10 @@ What attributes are available and where are they located? See the following imag
 ![data structure - details](https://github.com/fh-erfurt/WS2021_Java_Team_0_Service_8_mensa/blob/master/doc/diagrams/data_structure_uml.png)
 # General architecture
 The service __mensa__ is structured as a 3-tier layered application. These layers are
-- Presentation
-- Business
-- Persistence
+
+- Presentation - The interface for using clients and expose the data and functionality.
+- Business - Contains all components that include the logic that is implemented for data manipulation and data preparation/mapping
+- Persistence - Represents the access layer to the stored data.
+
 That's enough for small services. The first tier (presentation) is the interface for others to access the data and functionality.
 ![Architecture](https://github.com/fh-erfurt/WS2021_Java_Team_0_Service_8_mensa/blob/master/doc/diagrams/3-tier-architecture.png)
-**Presentation**
-This layer is the interface for using clients and expose the data and functionality.
-**Business**
-This layer contains all components that include the logic that is implemented for data manipulation and data preparation/mapping.
-**Persistence**
-This layer represents the access layer to the stored data.
